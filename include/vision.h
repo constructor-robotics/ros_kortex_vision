@@ -1,10 +1,8 @@
 #ifndef KINOVA_VISION_H
 #define KINOVA_VISION_H
 
-extern "C" {
 #include <gst/gst.h>
 #include <gst/app/gstappsink.h>
-}
 
 #include <ros/ros.h>
 
